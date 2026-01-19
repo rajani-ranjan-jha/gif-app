@@ -1,4 +1,4 @@
-const API_KEY = import.meta.env.VITE_API_KEY
+const API_KEY = import.meta.env.VITE_GIPHY_KEY
 
 export async function getGIF(type: string) {
     const res = await fetch(`https://api.giphy.com/v1/${type.toLowerCase()}/trending?api_key=${API_KEY}`)
